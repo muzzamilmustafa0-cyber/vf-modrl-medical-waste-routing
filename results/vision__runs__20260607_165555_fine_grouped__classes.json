@@ -1,0 +1,20 @@
+{
+  "classes": [
+    "body_tissue",
+    "gauze",
+    "general_waste",
+    "glove",
+    "mask",
+    "medical_cap",
+    "medical_glasses",
+    "metal_packaging",
+    "organic_waste",
+    "paper_packaging",
+    "shoe_cover",
+    "syringe",
+    "syringe_needle",
+    "test_tube",
+    "tweezers",
+    "urine_bag"
+  ]
+}

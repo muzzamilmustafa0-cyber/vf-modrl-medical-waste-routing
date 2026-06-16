@@ -1,0 +1,53 @@
+{
+  "model": "convnext_tiny",
+  "cv_macroF1_mean": null,
+  "cv_macroF1_std": null,
+  "cv_fold_macroF1": [],
+  "test_acc": 0.2917820867959372,
+  "test_macroF1": 0.20055653702030166,
+  "test_kappa": 0.02283223734515971,
+  "per_class": {
+    "general": {
+      "P": 0.05812417437252312,
+      "R": 0.4536082474226804,
+      "F1": 0.10304449648711944,
+      "support": 97
+    },
+    "infectious": {
+      "P": 0.8343558282208589,
+      "R": 0.35555555555555557,
+      "F1": 0.4986251145737855,
+      "support": 765
+    },
+    "pathological": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "support": 221
+    }
+  },
+  "confusion_matrix": [
+    [
+      44,
+      53,
+      0
+    ],
+    [
+      493,
+      272,
+      0
+    ],
+    [
+      220,
+      1,
+      0
+    ]
+  ],
+  "minutes": 6.6,
+  "holdout": "mw40",
+  "classes": [
+    "general",
+    "infectious",
+    "pathological"
+  ]
+}

@@ -1,0 +1,17 @@
+Unified images: 6218   (deduped 396)
+
+Per unified class:
+  sharps           1601
+  infectious       2132
+  pathological      489
+  general          1996
+
+Per source x class:
+  garbage  general          1733
+  mw40     general            97
+  mw40     infectious        765
+  mw40     pathological      221
+  pbw      general           166
+  pbw      infectious       1367
+  pbw      pathological      268
+  pbw      sharps           1601

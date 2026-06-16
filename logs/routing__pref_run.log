@@ -1,0 +1,66 @@
+training preference-conditioned VF-MODRL (4000 iters)
+it   0 obj=22.94 served=47.6 (0s)
+it 100 obj=6.26 served=21.5 (48s)
+it 200 obj=5.43 served=10.5 (66s)
+it 300 obj=4.92 served=10.5 (83s)
+it 400 obj=5.37 served=9.7 (99s)
+it 500 obj=5.45 served=10.6 (116s)
+it 600 obj=5.20 served=10.6 (140s)
+it 700 obj=5.49 served=18.4 (162s)
+it 800 obj=4.74 served=41.4 (191s)
+it 900 obj=4.18 served=44.2 (223s)
+it1000 obj=3.78 served=44.6 (269s)
+it1100 obj=3.78 served=44.7 (305s)
+it1200 obj=3.80 served=45.9 (339s)
+it1300 obj=3.72 served=44.1 (385s)
+it1400 obj=3.56 served=45.7 (422s)
+it1500 obj=4.41 served=46.1 (461s)
+it1600 obj=3.52 served=44.7 (516s)
+it1700 obj=3.47 served=45.9 (576s)
+it1800 obj=3.42 served=46.5 (648s)
+it1900 obj=3.46 served=44.5 (733s)
+it2000 obj=3.42 served=45.0 (825s)
+it2100 obj=3.26 served=43.1 (919s)
+it2200 obj=3.43 served=45.7 (1019s)
+it2300 obj=3.39 served=44.4 (1158s)
+it2400 obj=3.36 served=46.8 (1274s)
+it2500 obj=3.40 served=44.4 (1400s)
+it2600 obj=3.39 served=43.1 (1535s)
+it2700 obj=3.21 served=44.7 (1666s)
+it2800 obj=3.16 served=43.1 (1786s)
+it2900 obj=3.33 served=46.3 (1901s)
+it3000 obj=3.37 served=46.0 (2021s)
+it3100 obj=3.27 served=46.3 (2147s)
+it3200 obj=3.34 served=47.2 (2273s)
+it3300 obj=3.35 served=46.5 (2409s)
+it3400 obj=3.21 served=46.4 (2534s)
+it3500 obj=3.19 served=46.4 (2661s)
+it3600 obj=3.31 served=45.8 (2792s)
+it3700 obj=3.30 served=46.5 (2924s)
+it3800 obj=3.39 served=46.6 (3047s)
+it3900 obj=3.28 served=46.1 (3172s)
+
+=== PrefVF-MODRL (single policy) across operating points ===
+           obj  served
+HR_COEF               
+500      2.993   46.35
+1500     3.136   46.45
+3000     3.335   46.45
+6000     3.730   46.45
+
+=== prior per-HR VF-MODRL + NSGA-II (for reference) ===
+ HR_COEF   method   obj  obj_std  served  infeasible
+     500  NSGA-II 2.384    0.216   15.05         0.0
+     500 VF-MODRL 1.968    0.198    9.65         0.0
+     500   greedy 4.214    0.606   49.00         0.0
+    1500  NSGA-II 4.043    0.221   23.50         0.0
+    1500 VF-MODRL 4.059    0.234    9.65         0.0
+    1500   greedy 4.214    0.606   49.00         0.0
+    3000  NSGA-II 5.361    0.262   35.05         0.0
+    3000 VF-MODRL 3.774    0.489   49.00         0.0
+    3000   greedy 4.214    0.606   49.00         0.0
+    6000  NSGA-II 6.318    0.441   42.20         0.0
+    6000 VF-MODRL 3.726    0.466   49.00         0.0
+    6000   greedy 4.214    0.606   49.00         0.0
+
+saved -> pref_results.csv, pref_vf_modrl.pt

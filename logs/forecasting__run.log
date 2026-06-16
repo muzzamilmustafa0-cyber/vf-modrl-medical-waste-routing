@@ -1,0 +1,47 @@
+rows=53018 train=43953 test=9065 hospitals=49
+  SVR done (132s) -> {'MAE': 9.764461522350436, 'RMSE': 19.955574841697132, 'MAPE': 8.475566265488148}
+  RandomForest done (13s) -> {'MAE': 9.224050038610036, 'RMSE': 19.781941440726573, 'MAPE': 7.823425152724075}
+    [lstm] ep00 train L1=99.36
+    [lstm] ep01 train L1=78.32
+    [lstm] ep02 train L1=81.35
+    [lstm] ep03 train L1=51.93
+    [lstm] ep04 train L1=36.91
+    [lstm] ep05 train L1=27.79
+    [lstm] ep06 train L1=34.56
+    [lstm] ep07 train L1=23.70
+    [lstm] ep08 train L1=18.98
+    [lstm] ep09 train L1=24.65
+    [lstm] ep10 train L1=13.32
+    [lstm] ep11 train L1=20.47
+    [lstm] ep12 train L1=14.79
+    [lstm] ep13 train L1=13.49
+    [lstm] ep14 train L1=14.02
+  LSTM done (24s) -> {'MAE': 11.538476943969727, 'RMSE': 23.212607227051073, 'MAPE': 10.03591251373291}
+    [gru] ep00 train L1=121.39
+    [gru] ep01 train L1=76.79
+    [gru] ep02 train L1=61.99
+    [gru] ep03 train L1=47.43
+    [gru] ep04 train L1=40.88
+    [gru] ep05 train L1=32.69
+    [gru] ep06 train L1=33.91
+    [gru] ep07 train L1=21.14
+    [gru] ep08 train L1=16.35
+    [gru] ep09 train L1=17.49
+    [gru] ep10 train L1=18.91
+    [gru] ep11 train L1=12.78
+    [gru] ep12 train L1=12.24
+    [gru] ep13 train L1=15.84
+    [gru] ep14 train L1=14.44
+  GRU done (36s) -> {'MAE': 11.484834671020508, 'RMSE': 23.192991526688214, 'MAPE': 9.651180267333984}
+
+=== FORECAST BENCHMARK (sorted by RMSE) ===
+                  MAE    RMSE    MAPE
+RandomForest    9.224  19.782   7.823
+SVR             9.764  19.956   8.476
+GRU            11.485  23.193   9.651
+LSTM           11.538  23.213  10.036
+ARIMA          15.561  28.795  14.030
+SeasonalNaive  15.616  31.604  13.165
+
+best model: RandomForest
+saved -> C:\Users\utente\OneDrive - Università degli Studi dell'Aquila\Documenti\Qazi Salman Friend Paper\dataset_build\results\forecasting

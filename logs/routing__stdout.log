@@ -1,0 +1,178 @@
+
+######## HR_COEF=500 : training VF-MODRL (1500 iters) ########
+it   0 obj=35.88 served=46.1/49 mand_post=0.58 (1s)
+it  50 obj=6.82 served=45.5/49 mand_post=0.00 (22s)
+it 100 obj=2.53 served=11.0/49 mand_post=0.00 (34s)
+it 150 obj=2.23 served=10.8/49 mand_post=0.00 (41s)
+it 200 obj=2.16 served=10.6/49 mand_post=0.00 (49s)
+it 250 obj=2.10 served=10.6/49 mand_post=0.00 (56s)
+it 300 obj=2.07 served=10.7/49 mand_post=0.00 (63s)
+it 350 obj=2.11 served=10.4/49 mand_post=0.00 (69s)
+it 400 obj=2.04 served=10.9/49 mand_post=0.00 (76s)
+it 450 obj=2.02 served=10.6/49 mand_post=0.00 (82s)
+it 500 obj=1.99 served=10.1/49 mand_post=0.00 (89s)
+it 550 obj=2.03 served=10.9/49 mand_post=0.00 (95s)
+it 600 obj=2.04 served=10.7/49 mand_post=0.00 (102s)
+it 650 obj=2.07 served=11.0/49 mand_post=0.00 (109s)
+it 700 obj=1.94 served=10.2/49 mand_post=0.00 (116s)
+it 750 obj=1.98 served=10.1/49 mand_post=0.00 (123s)
+it 800 obj=1.97 served=10.3/49 mand_post=0.00 (130s)
+it 850 obj=1.95 served=10.4/49 mand_post=0.00 (137s)
+it 900 obj=1.94 served=10.6/49 mand_post=0.00 (145s)
+it 950 obj=1.97 served=10.4/49 mand_post=0.00 (154s)
+it1000 obj=1.98 served=10.7/49 mand_post=0.00 (163s)
+it1050 obj=1.91 served=10.1/49 mand_post=0.00 (172s)
+it1100 obj=1.93 served=9.9/49 mand_post=0.00 (184s)
+it1150 obj=1.97 served=10.7/49 mand_post=0.00 (196s)
+it1200 obj=1.93 served=10.3/49 mand_post=0.00 (209s)
+it1250 obj=1.95 served=10.3/49 mand_post=0.00 (221s)
+it1300 obj=2.01 served=11.0/49 mand_post=0.00 (235s)
+it1350 obj=1.97 served=11.0/49 mand_post=0.00 (249s)
+it1400 obj=1.98 served=11.0/49 mand_post=0.00 (265s)
+it1450 obj=1.99 served=10.6/49 mand_post=0.00 (279s)
+-- evaluating all methods on 20 held-out instances --
+            obj  served
+method                 
+NSGA-II   2.384   15.05
+VF-MODRL  1.968    9.65
+greedy    4.214   49.00
+random    7.489   49.00
+
+######## HR_COEF=1500 : training VF-MODRL (1500 iters) ########
+it   0 obj=22.19 served=47.6/49 mand_post=0.30 (0s)
+it  50 obj=6.45 served=40.2/49 mand_post=0.00 (14s)
+it 100 obj=4.31 served=10.5/49 mand_post=0.00 (24s)
+it 150 obj=4.10 served=10.3/49 mand_post=0.00 (31s)
+it 200 obj=4.20 served=10.3/49 mand_post=0.00 (38s)
+it 250 obj=4.11 served=10.0/49 mand_post=0.00 (45s)
+it 300 obj=4.12 served=10.9/49 mand_post=0.00 (52s)
+it 350 obj=4.02 served=10.3/49 mand_post=0.00 (59s)
+it 400 obj=4.01 served=10.5/49 mand_post=0.00 (66s)
+it 450 obj=4.00 served=10.5/49 mand_post=0.00 (73s)
+it 500 obj=3.96 served=10.6/49 mand_post=0.00 (80s)
+it 550 obj=4.11 served=10.7/49 mand_post=0.00 (87s)
+it 600 obj=3.95 served=10.2/49 mand_post=0.00 (94s)
+it 650 obj=3.96 served=9.9/49 mand_post=0.00 (101s)
+it 700 obj=4.02 served=10.7/49 mand_post=0.00 (108s)
+it 750 obj=3.95 served=10.1/49 mand_post=0.00 (115s)
+it 800 obj=4.07 served=10.2/49 mand_post=0.00 (122s)
+it 850 obj=3.98 served=10.1/49 mand_post=0.00 (130s)
+it 900 obj=4.01 served=10.0/49 mand_post=0.00 (138s)
+it 950 obj=3.96 served=9.8/49 mand_post=0.00 (147s)
+it1000 obj=3.96 served=10.4/49 mand_post=0.00 (157s)
+it1050 obj=4.00 served=9.9/49 mand_post=0.00 (170s)
+it1100 obj=3.99 served=10.4/49 mand_post=0.00 (183s)
+it1150 obj=4.00 served=10.6/49 mand_post=0.00 (198s)
+it1200 obj=3.99 served=10.8/49 mand_post=0.00 (214s)
+it1250 obj=3.99 served=10.3/49 mand_post=0.00 (229s)
+it1300 obj=3.93 served=10.9/49 mand_post=0.00 (244s)
+it1350 obj=4.06 served=10.8/49 mand_post=0.00 (260s)
+it1400 obj=4.01 served=10.4/49 mand_post=0.00 (275s)
+it1450 obj=4.00 served=10.3/49 mand_post=0.00 (289s)
+-- evaluating all methods on 20 held-out instances --
+            obj  served
+method                 
+NSGA-II   4.043   23.50
+VF-MODRL  4.059    9.65
+greedy    4.214   49.00
+random    7.489   49.00
+
+######## HR_COEF=3000 : training VF-MODRL (1500 iters) ########
+it   0 obj=15.26 served=47.9/49 mand_post=0.16 (0s)
+it  50 obj=7.10 served=48.0/49 mand_post=0.00 (13s)
+it 100 obj=6.07 served=47.3/49 mand_post=0.00 (26s)
+it 150 obj=5.43 served=46.2/49 mand_post=0.00 (41s)
+it 200 obj=4.80 served=47.1/49 mand_post=0.00 (54s)
+it 250 obj=4.42 served=48.1/49 mand_post=0.00 (69s)
+it 300 obj=4.31 served=48.2/49 mand_post=0.00 (83s)
+it 350 obj=4.13 served=48.4/49 mand_post=0.00 (97s)
+it 400 obj=4.02 served=48.2/49 mand_post=0.00 (111s)
+it 450 obj=3.98 served=48.5/49 mand_post=0.00 (124s)
+it 500 obj=3.92 served=48.7/49 mand_post=0.00 (143s)
+it 550 obj=4.08 served=48.3/49 mand_post=0.00 (157s)
+it 600 obj=3.85 served=48.5/49 mand_post=0.00 (170s)
+it 650 obj=3.88 served=48.5/49 mand_post=0.00 (183s)
+it 700 obj=3.88 served=48.5/49 mand_post=0.00 (196s)
+it 750 obj=3.70 served=48.6/49 mand_post=0.00 (209s)
+it 800 obj=3.74 served=48.8/49 mand_post=0.00 (224s)
+it 850 obj=3.63 served=48.8/49 mand_post=0.00 (243s)
+it 900 obj=3.82 served=48.7/49 mand_post=0.00 (264s)
+it 950 obj=3.91 served=48.7/49 mand_post=0.00 (291s)
+it1000 obj=3.71 served=48.5/49 mand_post=0.00 (325s)
+it1050 obj=3.76 served=48.5/49 mand_post=0.00 (364s)
+it1100 obj=3.70 served=48.7/49 mand_post=0.00 (406s)
+it1150 obj=3.67 served=49.0/49 mand_post=0.00 (445s)
+it1200 obj=3.73 served=48.7/49 mand_post=0.00 (491s)
+it1250 obj=3.70 served=48.7/49 mand_post=0.00 (539s)
+it1300 obj=3.69 served=49.0/49 mand_post=0.00 (587s)
+it1350 obj=3.76 served=48.4/49 mand_post=0.00 (631s)
+it1400 obj=3.75 served=48.9/49 mand_post=0.00 (677s)
+it1450 obj=3.79 served=48.7/49 mand_post=0.00 (729s)
+-- evaluating all methods on 20 held-out instances --
+            obj  served
+method                 
+NSGA-II   5.361   35.05
+VF-MODRL  3.774   49.00
+greedy    4.214   49.00
+random    7.489   49.00
+
+######## HR_COEF=6000 : training VF-MODRL (1500 iters) ########
+it   0 obj=19.55 served=46.8/49 mand_post=0.23 (0s)
+it  50 obj=6.85 served=48.7/49 mand_post=0.00 (14s)
+it 100 obj=6.07 served=48.5/49 mand_post=0.00 (27s)
+it 150 obj=5.59 served=48.6/49 mand_post=0.00 (40s)
+it 200 obj=5.30 served=48.6/49 mand_post=0.00 (53s)
+it 250 obj=4.43 served=48.7/49 mand_post=0.00 (67s)
+it 300 obj=4.26 served=48.8/49 mand_post=0.00 (80s)
+it 350 obj=4.13 served=49.0/49 mand_post=0.00 (93s)
+it 400 obj=4.14 served=49.0/49 mand_post=0.00 (107s)
+it 450 obj=3.98 served=48.9/49 mand_post=0.00 (120s)
+it 500 obj=3.94 served=49.0/49 mand_post=0.00 (133s)
+it 550 obj=3.99 served=48.8/49 mand_post=0.00 (147s)
+it 600 obj=3.84 served=48.9/49 mand_post=0.00 (160s)
+it 650 obj=3.83 served=49.0/49 mand_post=0.00 (173s)
+it 700 obj=3.81 served=48.9/49 mand_post=0.00 (187s)
+it 750 obj=3.96 served=48.9/49 mand_post=0.00 (200s)
+it 800 obj=3.71 served=49.0/49 mand_post=0.00 (215s)
+it 850 obj=3.83 served=49.0/49 mand_post=0.00 (233s)
+it 900 obj=3.75 served=49.0/49 mand_post=0.00 (253s)
+it 950 obj=3.71 served=49.0/49 mand_post=0.00 (276s)
+it1000 obj=3.70 served=49.0/49 mand_post=0.00 (305s)
+it1050 obj=3.76 served=49.0/49 mand_post=0.00 (340s)
+it1100 obj=3.70 served=49.0/49 mand_post=0.00 (378s)
+it1150 obj=3.77 served=49.0/49 mand_post=0.00 (418s)
+it1200 obj=3.80 served=49.0/49 mand_post=0.00 (467s)
+it1250 obj=3.76 served=48.9/49 mand_post=0.00 (515s)
+it1300 obj=3.76 served=48.9/49 mand_post=0.00 (564s)
+it1350 obj=3.79 served=48.9/49 mand_post=0.00 (617s)
+it1400 obj=3.69 served=48.8/49 mand_post=0.00 (669s)
+it1450 obj=3.70 served=49.0/49 mand_post=0.00 (727s)
+-- evaluating all methods on 20 held-out instances --
+            obj  served
+method                 
+NSGA-II   6.318    42.2
+VF-MODRL  3.726    49.0
+greedy    4.214    49.0
+random    7.489    49.0
+
+=== COMPARISON (mean obj | served | infeasible-rate) ===
+                    obj  obj_std  served  infeasible
+HR_COEF method                                      
+500     NSGA-II   2.384    0.216   15.05         0.0
+        VF-MODRL  1.968    0.198    9.65         0.0
+        greedy    4.214    0.606   49.00         0.0
+        random    7.489    0.709   49.00         0.0
+1500    NSGA-II   4.043    0.221   23.50         0.0
+        VF-MODRL  4.059    0.234    9.65         0.0
+        greedy    4.214    0.606   49.00         0.0
+        random    7.489    0.709   49.00         0.0
+3000    NSGA-II   5.361    0.262   35.05         0.0
+        VF-MODRL  3.774    0.489   49.00         0.0
+        greedy    4.214    0.606   49.00         0.0
+        random    7.489    0.709   49.00         0.0
+6000    NSGA-II   6.318    0.441   42.20         0.0
+        VF-MODRL  3.726    0.466   49.00         0.0
+        greedy    4.214    0.606   49.00         0.0
+        random    7.489    0.709   49.00         0.0
+
+DONE (40.3 min). saved -> C:\Users\utente\OneDrive - Università degli Studi dell'Aquila\Documenti\Qazi Salman Friend Paper\dataset_build\results\routing

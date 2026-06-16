@@ -1,0 +1,744 @@
+[
+  {
+    "model": "vgg16",
+    "cv_macroF1_mean": null,
+    "cv_macroF1_std": null,
+    "cv_fold_macroF1": [],
+    "test_acc": 0.4939981532779317,
+    "test_macroF1": 0.27707831707864133,
+    "test_kappa": 0.05238148461575309,
+    "per_class": {
+      "general": {
+        "P": 0.07819905213270142,
+        "R": 0.3402061855670103,
+        "F1": 0.12716763005780346,
+        "support": 97
+      },
+      "infectious": {
+        "P": 0.7594553706505295,
+        "R": 0.6562091503267974,
+        "F1": 0.7040673211781207,
+        "support": 765
+      },
+      "pathological": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "support": 221
+      }
+    },
+    "confusion_matrix": [
+      [
+        33,
+        64,
+        0
+      ],
+      [
+        263,
+        502,
+        0
+      ],
+      [
+        126,
+        95,
+        0
+      ]
+    ],
+    "minutes": 13.5,
+    "holdout": "mw40",
+    "classes": [
+      "general",
+      "infectious",
+      "pathological"
+    ]
+  },
+  {
+    "model": "resnet50",
+    "cv_macroF1_mean": null,
+    "cv_macroF1_std": null,
+    "cv_fold_macroF1": [],
+    "test_acc": 0.5383194829178208,
+    "test_macroF1": 0.3739333499608036,
+    "test_kappa": 0.19579765288755435,
+    "per_class": {
+      "general": {
+        "P": 0.07264957264957266,
+        "R": 0.35051546391752575,
+        "F1": 0.12035398230088495,
+        "support": 97
+      },
+      "infectious": {
+        "P": 0.8888888888888888,
+        "R": 0.6797385620915033,
+        "F1": 0.7703703703703704,
+        "support": 765
+      },
+      "pathological": {
+        "P": 0.9666666666666667,
+        "R": 0.13122171945701358,
+        "F1": 0.23107569721115537,
+        "support": 221
+      }
+    },
+    "confusion_matrix": [
+      [
+        34,
+        63,
+        0
+      ],
+      [
+        244,
+        520,
+        1
+      ],
+      [
+        190,
+        2,
+        29
+      ]
+    ],
+    "minutes": 4.5,
+    "holdout": "mw40",
+    "classes": [
+      "general",
+      "infectious",
+      "pathological"
+    ]
+  },
+  {
+    "model": "densenet121",
+    "cv_macroF1_mean": null,
+    "cv_macroF1_std": null,
+    "cv_fold_macroF1": [],
+    "test_acc": 0.09325946445060018,
+    "test_macroF1": 0.07586694214434414,
+    "test_kappa": -0.050258045020116215,
+    "per_class": {
+      "general": {
+        "P": 0.05740181268882175,
+        "R": 0.5876288659793815,
+        "F1": 0.10458715596330276,
+        "support": 97
+      },
+      "infectious": {
+        "P": 0.5061728395061729,
+        "R": 0.05359477124183006,
+        "F1": 0.09692671394799054,
+        "support": 765
+      },
+      "pathological": {
+        "P": 0.3333333333333333,
+        "R": 0.013574660633484163,
+        "F1": 0.02608695652173913,
+        "support": 221
+      }
+    },
+    "confusion_matrix": [
+      [
+        57,
+        40,
+        0
+      ],
+      [
+        718,
+        41,
+        6
+      ],
+      [
+        218,
+        0,
+        3
+      ]
+    ],
+    "minutes": 4.6,
+    "holdout": "mw40",
+    "classes": [
+      "general",
+      "infectious",
+      "pathological"
+    ]
+  },
+  {
+    "model": "efficientnet_b0",
+    "cv_macroF1_mean": null,
+    "cv_macroF1_std": null,
+    "cv_fold_macroF1": [],
+    "test_acc": 0.1634349030470914,
+    "test_macroF1": 0.1626872567420895,
+    "test_kappa": 0.027883512228758955,
+    "per_class": {
+      "general": {
+        "P": 0.08856848609680741,
+        "R": 0.8865979381443299,
+        "F1": 0.16104868913857678,
+        "support": 97
+      },
+      "infectious": {
+        "P": 0.8658536585365854,
+        "R": 0.09281045751633987,
+        "F1": 0.16765053128689492,
+        "support": 765
+      },
+      "pathological": {
+        "P": 0.6666666666666666,
+        "R": 0.09049773755656108,
+        "F1": 0.1593625498007968,
+        "support": 221
+      }
+    },
+    "confusion_matrix": [
+      [
+        86,
+        11,
+        0
+      ],
+      [
+        684,
+        71,
+        10
+      ],
+      [
+        201,
+        0,
+        20
+      ]
+    ],
+    "minutes": 3.5,
+    "holdout": "mw40",
+    "classes": [
+      "general",
+      "infectious",
+      "pathological"
+    ]
+  },
+  {
+    "model": "mobilenet_v3_large",
+    "cv_macroF1_mean": null,
+    "cv_macroF1_std": null,
+    "cv_fold_macroF1": [],
+    "test_acc": 0.12927054478301014,
+    "test_macroF1": 0.0956941751059398,
+    "test_kappa": -0.0034694587408548028,
+    "per_class": {
+      "general": {
+        "P": 0.08035714285714286,
+        "R": 0.8350515463917526,
+        "F1": 0.14660633484162897,
+        "support": 97
+      },
+      "infectious": {
+        "P": 0.7866666666666666,
+        "R": 0.07712418300653595,
+        "F1": 0.14047619047619048,
+        "support": 765
+      },
+      "pathological": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "support": 221
+      }
+    },
+    "confusion_matrix": [
+      [
+        81,
+        16,
+        0
+      ],
+      [
+        706,
+        59,
+        0
+      ],
+      [
+        221,
+        0,
+        0
+      ]
+    ],
+    "minutes": 4.7,
+    "holdout": "mw40",
+    "classes": [
+      "general",
+      "infectious",
+      "pathological"
+    ]
+  },
+  {
+    "model": "convnext_tiny",
+    "cv_macroF1_mean": null,
+    "cv_macroF1_std": null,
+    "cv_fold_macroF1": [],
+    "test_acc": 0.2917820867959372,
+    "test_macroF1": 0.20055653702030166,
+    "test_kappa": 0.02283223734515971,
+    "per_class": {
+      "general": {
+        "P": 0.05812417437252312,
+        "R": 0.4536082474226804,
+        "F1": 0.10304449648711944,
+        "support": 97
+      },
+      "infectious": {
+        "P": 0.8343558282208589,
+        "R": 0.35555555555555557,
+        "F1": 0.4986251145737855,
+        "support": 765
+      },
+      "pathological": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "support": 221
+      }
+    },
+    "confusion_matrix": [
+      [
+        44,
+        53,
+        0
+      ],
+      [
+        493,
+        272,
+        0
+      ],
+      [
+        220,
+        1,
+        0
+      ]
+    ],
+    "minutes": 6.6,
+    "holdout": "mw40",
+    "classes": [
+      "general",
+      "infectious",
+      "pathological"
+    ]
+  },
+  {
+    "model": "vit_b_16",
+    "cv_macroF1_mean": null,
+    "cv_macroF1_std": null,
+    "cv_fold_macroF1": [],
+    "test_acc": 0.10526315789473684,
+    "test_macroF1": 0.09992927864214991,
+    "test_kappa": -0.01708570863676795,
+    "per_class": {
+      "general": {
+        "P": 0.07849133537206932,
+        "R": 0.7938144329896907,
+        "F1": 0.14285714285714285,
+        "support": 97
+      },
+      "infectious": {
+        "P": 0.5348837209302325,
+        "R": 0.030065359477124184,
+        "F1": 0.05693069306930693,
+        "support": 765
+      },
+      "pathological": {
+        "P": 0.23728813559322035,
+        "R": 0.06334841628959276,
+        "F1": 0.1,
+        "support": 221
+      }
+    },
+    "confusion_matrix": [
+      [
+        77,
+        20,
+        0
+      ],
+      [
+        697,
+        23,
+        45
+      ],
+      [
+        207,
+        0,
+        14
+      ]
+    ],
+    "minutes": 14.9,
+    "holdout": "mw40",
+    "classes": [
+      "general",
+      "infectious",
+      "pathological"
+    ]
+  },
+  {
+    "model": "vgg16",
+    "cv_macroF1_mean": null,
+    "cv_macroF1_std": null,
+    "cv_fold_macroF1": [],
+    "test_acc": 0.14436424208772905,
+    "test_macroF1": 0.10270161936828603,
+    "test_kappa": 0.009802288056828479,
+    "per_class": {
+      "general": {
+        "P": 0.09453032104637336,
+        "R": 0.9578313253012049,
+        "F1": 0.17207792207792208,
+        "support": 166
+      },
+      "infectious": {
+        "P": 0.8559322033898306,
+        "R": 0.07388441843452817,
+        "F1": 0.13602693602693602,
+        "support": 1367
+      },
+      "pathological": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "support": 268
+      }
+    },
+    "confusion_matrix": [
+      [
+        159,
+        6,
+        1
+      ],
+      [
+        1266,
+        101,
+        0
+      ],
+      [
+        257,
+        11,
+        0
+      ]
+    ],
+    "minutes": 8.3,
+    "holdout": "pbw",
+    "classes": [
+      "general",
+      "infectious",
+      "pathological"
+    ]
+  },
+  {
+    "model": "resnet50",
+    "cv_macroF1_mean": null,
+    "cv_macroF1_std": null,
+    "cv_fold_macroF1": [],
+    "test_acc": 0.09050527484730705,
+    "test_macroF1": 0.05781876538229968,
+    "test_kappa": -0.005219235491210172,
+    "per_class": {
+      "general": {
+        "P": 0.08994413407821229,
+        "R": 0.9698795180722891,
+        "F1": 0.16462167689161555,
+        "support": 166
+      },
+      "infectious": {
+        "P": 0.125,
+        "R": 0.000731528895391368,
+        "F1": 0.0014545454545454545,
+        "support": 1367
+      },
+      "pathological": {
+        "P": 0.3333333333333333,
+        "R": 0.0037313432835820895,
+        "F1": 0.007380073800738007,
+        "support": 268
+      }
+    },
+    "confusion_matrix": [
+      [
+        161,
+        3,
+        2
+      ],
+      [
+        1366,
+        1,
+        0
+      ],
+      [
+        263,
+        4,
+        1
+      ]
+    ],
+    "minutes": 5.0,
+    "holdout": "pbw",
+    "classes": [
+      "general",
+      "infectious",
+      "pathological"
+    ]
+  },
+  {
+    "model": "densenet121",
+    "cv_macroF1_mean": null,
+    "cv_macroF1_std": null,
+    "cv_fold_macroF1": [],
+    "test_acc": 0.09217101610216547,
+    "test_macroF1": 0.05646697320060116,
+    "test_kappa": -0.0004426955572800484,
+    "per_class": {
+      "general": {
+        "P": 0.09171762090050027,
+        "R": 0.9939759036144579,
+        "F1": 0.16793893129770993,
+        "support": 166
+      },
+      "infectious": {
+        "P": 1.0,
+        "R": 0.000731528895391368,
+        "F1": 0.0014619883040935672,
+        "support": 1367
+      },
+      "pathological": {
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "support": 268
+      }
+    },
+    "confusion_matrix": [
+      [
+        165,
+        0,
+        1
+      ],
+      [
+        1366,
+        1,
+        0
+      ],
+      [
+        268,
+        0,
+        0
+      ]
+    ],
+    "minutes": 7.6,
+    "holdout": "pbw",
+    "classes": [
+      "general",
+      "infectious",
+      "pathological"
+    ]
+  },
+  {
+    "model": "efficientnet_b0",
+    "cv_macroF1_mean": null,
+    "cv_macroF1_std": null,
+    "cv_fold_macroF1": [],
+    "test_acc": 0.10105496946141032,
+    "test_macroF1": 0.06684333781604092,
+    "test_kappa": 0.002698285875333606,
+    "per_class": {
+      "general": {
+        "P": 0.09218662169758292,
+        "R": 0.9879518072289156,
+        "F1": 0.1686375321336761,
+        "support": 166
+      },
+      "infectious": {
+        "P": 1.0,
+        "R": 0.012435991221653255,
+        "F1": 0.024566473988439308,
+        "support": 1367
+      },
+      "pathological": {
+        "P": 0.2,
+        "R": 0.0037313432835820895,
+        "F1": 0.007326007326007326,
+        "support": 268
+      }
+    },
+    "confusion_matrix": [
+      [
+        164,
+        0,
+        2
+      ],
+      [
+        1348,
+        17,
+        2
+      ],
+      [
+        267,
+        0,
+        1
+      ]
+    ],
+    "minutes": 7.1,
+    "holdout": "pbw",
+    "classes": [
+      "general",
+      "infectious",
+      "pathological"
+    ]
+  },
+  {
+    "model": "mobilenet_v3_large",
+    "cv_macroF1_mean": null,
+    "cv_macroF1_std": null,
+    "cv_fold_macroF1": [],
+    "test_acc": 0.0977234869516935,
+    "test_macroF1": 0.06536619932361713,
+    "test_kappa": 0.0027933541477629387,
+    "per_class": {
+      "general": {
+        "P": 0.0926856504745952,
+        "R": 1.0,
+        "F1": 0.16964741951967297,
+        "support": 166
+      },
+      "infectious": {
+        "P": 1.0,
+        "R": 0.005852231163130944,
+        "F1": 0.011636363636363636,
+        "support": 1367
+      },
+      "pathological": {
+        "P": 1.0,
+        "R": 0.007462686567164179,
+        "F1": 0.014814814814814815,
+        "support": 268
+      }
+    },
+    "confusion_matrix": [
+      [
+        166,
+        0,
+        0
+      ],
+      [
+        1359,
+        8,
+        0
+      ],
+      [
+        266,
+        0,
+        2
+      ]
+    ],
+    "minutes": 4.7,
+    "holdout": "pbw",
+    "classes": [
+      "general",
+      "infectious",
+      "pathological"
+    ]
+  },
+  {
+    "model": "convnext_tiny",
+    "cv_macroF1_mean": null,
+    "cv_macroF1_std": null,
+    "cv_fold_macroF1": [],
+    "test_acc": 0.1687951138256524,
+    "test_macroF1": 0.16286033973336625,
+    "test_kappa": 0.03381386463058145,
+    "per_class": {
+      "general": {
+        "P": 0.09714632665452337,
+        "R": 0.963855421686747,
+        "F1": 0.1765030336458908,
+        "support": 166
+      },
+      "infectious": {
+        "P": 0.9682539682539683,
+        "R": 0.08924652523774688,
+        "F1": 0.16342933690555927,
+        "support": 1367
+      },
+      "pathological": {
+        "P": 0.7857142857142857,
+        "R": 0.08208955223880597,
+        "F1": 0.14864864864864866,
+        "support": 268
+      }
+    },
+    "confusion_matrix": [
+      [
+        160,
+        3,
+        3
+      ],
+      [
+        1242,
+        122,
+        3
+      ],
+      [
+        245,
+        1,
+        22
+      ]
+    ],
+    "minutes": 4.4,
+    "holdout": "pbw",
+    "classes": [
+      "general",
+      "infectious",
+      "pathological"
+    ]
+  },
+  {
+    "model": "vit_b_16",
+    "cv_macroF1_mean": null,
+    "cv_macroF1_std": null,
+    "cv_fold_macroF1": [],
+    "test_acc": 0.09272626318711827,
+    "test_macroF1": 0.061740289611332676,
+    "test_kappa": -0.004548543800343419,
+    "per_class": {
+      "general": {
+        "P": 0.09090909090909091,
+        "R": 0.9759036144578314,
+        "F1": 0.16632443531827515,
+        "support": 166
+      },
+      "infectious": {
+        "P": 0.25,
+        "R": 0.0021945866861741038,
+        "F1": 0.00435097897026831,
+        "support": 1367
+      },
+      "pathological": {
+        "P": 0.2857142857142857,
+        "R": 0.007462686567164179,
+        "F1": 0.014545454545454545,
+        "support": 268
+      }
+    },
+    "confusion_matrix": [
+      [
+        162,
+        3,
+        1
+      ],
+      [
+        1360,
+        3,
+        4
+      ],
+      [
+        260,
+        6,
+        2
+      ]
+    ],
+    "minutes": 4.7,
+    "holdout": "pbw",
+    "classes": [
+      "general",
+      "infectious",
+      "pathological"
+    ]
+  }
+]

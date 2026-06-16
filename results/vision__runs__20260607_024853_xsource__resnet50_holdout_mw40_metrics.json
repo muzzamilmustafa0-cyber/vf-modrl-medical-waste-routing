@@ -1,0 +1,53 @@
+{
+  "model": "resnet50",
+  "cv_macroF1_mean": null,
+  "cv_macroF1_std": null,
+  "cv_fold_macroF1": [],
+  "test_acc": 0.5383194829178208,
+  "test_macroF1": 0.3739333499608036,
+  "test_kappa": 0.19579765288755435,
+  "per_class": {
+    "general": {
+      "P": 0.07264957264957266,
+      "R": 0.35051546391752575,
+      "F1": 0.12035398230088495,
+      "support": 97
+    },
+    "infectious": {
+      "P": 0.8888888888888888,
+      "R": 0.6797385620915033,
+      "F1": 0.7703703703703704,
+      "support": 765
+    },
+    "pathological": {
+      "P": 0.9666666666666667,
+      "R": 0.13122171945701358,
+      "F1": 0.23107569721115537,
+      "support": 221
+    }
+  },
+  "confusion_matrix": [
+    [
+      34,
+      63,
+      0
+    ],
+    [
+      244,
+      520,
+      1
+    ],
+    [
+      190,
+      2,
+      29
+    ]
+  ],
+  "minutes": 4.5,
+  "holdout": "mw40",
+  "classes": [
+    "general",
+    "infectious",
+    "pathological"
+  ]
+}

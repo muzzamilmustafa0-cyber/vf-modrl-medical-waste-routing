@@ -1,0 +1,93 @@
+
+######## small-instance gap, HR_COEF=500 (n=8) ########
+it   0 obj=5.77 served=6.8/8 mand_post=0.09 (1s)
+it  50 obj=0.69 served=4.2/8 mand_post=0.00 (8s)
+it 100 obj=0.43 served=1.9/8 mand_post=0.00 (14s)
+it 150 obj=0.40 served=1.9/8 mand_post=0.00 (19s)
+it 200 obj=0.40 served=1.8/8 mand_post=0.00 (25s)
+it 250 obj=0.41 served=1.7/8 mand_post=0.00 (30s)
+it 300 obj=0.39 served=1.6/8 mand_post=0.00 (35s)
+it 350 obj=0.40 served=1.8/8 mand_post=0.00 (40s)
+it 400 obj=0.41 served=1.8/8 mand_post=0.00 (45s)
+it 450 obj=0.39 served=1.4/8 mand_post=0.00 (51s)
+it 500 obj=0.41 served=1.8/8 mand_post=0.00 (56s)
+it 550 obj=0.40 served=1.7/8 mand_post=0.00 (61s)
+it 600 obj=0.40 served=1.7/8 mand_post=0.00 (67s)
+it 650 obj=0.42 served=1.7/8 mand_post=0.00 (72s)
+it 700 obj=0.38 served=1.6/8 mand_post=0.00 (77s)
+it 750 obj=0.42 served=1.9/8 mand_post=0.00 (83s)
+it 800 obj=0.41 served=1.6/8 mand_post=0.00 (88s)
+it 850 obj=0.38 served=1.6/8 mand_post=0.00 (92s)
+it 900 obj=0.41 served=1.9/8 mand_post=0.00 (97s)
+it 950 obj=0.41 served=1.8/8 mand_post=0.00 (101s)
+it1000 obj=0.41 served=1.8/8 mand_post=0.00 (106s)
+it1050 obj=0.40 served=1.7/8 mand_post=0.00 (113s)
+it1100 obj=0.38 served=1.7/8 mand_post=0.00 (122s)
+it1150 obj=0.41 served=1.9/8 mand_post=0.00 (131s)
+  inst40000: VF=0.425 MILP=0.400(Optimal) NSGA=0.400 greedy=0.521
+  inst40001: VF=0.571 MILP=0.571(Optimal) NSGA=0.571 greedy=1.304
+  inst40002: VF=0.374 MILP=0.374(Optimal) NSGA=0.374 greedy=0.559
+  inst40003: VF=0.571 MILP=0.544(Optimal) NSGA=0.544 greedy=0.728
+  inst40004: VF=0.142 MILP=0.142(Optimal) NSGA=0.142 greedy=0.880
+  inst40005: VF=0.376 MILP=0.362(Optimal) NSGA=0.362 greedy=0.811
+  inst40006: VF=0.420 MILP=0.420(Optimal) NSGA=0.420 greedy=0.986
+  inst40007: VF=0.359 MILP=0.344(Optimal) NSGA=0.344 greedy=0.725
+  inst40008: VF=0.389 MILP=0.389(Optimal) NSGA=0.389 greedy=0.663
+  inst40009: VF=0.636 MILP=0.579(Optimal) NSGA=0.579 greedy=1.099
+  inst40010: VF=0.409 MILP=0.383(Optimal) NSGA=0.383 greedy=0.915
+  inst40011: VF=0.165 MILP=0.165(Optimal) NSGA=0.165 greedy=1.032
+  inst40012: VF=0.417 MILP=0.412(Optimal) NSGA=0.412 greedy=0.811
+  inst40013: VF=0.427 MILP=0.423(Optimal) NSGA=0.423 greedy=0.972
+  inst40014: VF=0.468 MILP=0.448(Optimal) NSGA=0.448 greedy=1.144
+  ==> mean obj: VF=0.410 MILP=0.397 NSGA=0.397 greedy=0.877
+  ==> optimality gap: VF-MODRL +2.8%  |  NSGA-II -0.0%  |  greedy +155.8%
+
+######## small-instance gap, HR_COEF=3000 (n=8) ########
+it   0 obj=2.74 served=7.2/8 mand_post=0.03 (0s)
+it  50 obj=0.90 served=7.7/8 mand_post=0.00 (7s)
+it 100 obj=0.85 served=7.9/8 mand_post=0.00 (14s)
+it 150 obj=0.81 served=7.9/8 mand_post=0.00 (22s)
+it 200 obj=0.81 served=8.0/8 mand_post=0.00 (30s)
+it 250 obj=0.81 served=8.0/8 mand_post=0.00 (40s)
+it 300 obj=0.77 served=7.9/8 mand_post=0.00 (49s)
+it 350 obj=0.78 served=8.0/8 mand_post=0.00 (68s)
+it 400 obj=0.76 served=8.0/8 mand_post=0.00 (78s)
+it 450 obj=0.76 served=8.0/8 mand_post=0.00 (88s)
+it 500 obj=0.75 served=8.0/8 mand_post=0.00 (97s)
+it 550 obj=0.74 served=8.0/8 mand_post=0.00 (107s)
+it 600 obj=0.74 served=8.0/8 mand_post=0.00 (117s)
+it 650 obj=0.77 served=8.0/8 mand_post=0.00 (127s)
+it 700 obj=0.78 served=8.0/8 mand_post=0.00 (136s)
+it 750 obj=0.77 served=8.0/8 mand_post=0.00 (145s)
+it 800 obj=0.75 served=8.0/8 mand_post=0.00 (154s)
+it 850 obj=0.73 served=8.0/8 mand_post=0.00 (168s)
+it 900 obj=0.76 served=7.9/8 mand_post=0.00 (180s)
+it 950 obj=0.76 served=8.0/8 mand_post=0.00 (189s)
+it1000 obj=0.75 served=8.0/8 mand_post=0.00 (199s)
+it1050 obj=0.75 served=8.0/8 mand_post=0.00 (208s)
+it1100 obj=0.77 served=7.9/8 mand_post=0.00 (216s)
+it1150 obj=0.73 served=8.0/8 mand_post=0.00 (226s)
+  inst40000: VF=0.505 MILP=0.505(Optimal) NSGA=0.528 greedy=0.521
+  inst40001: VF=0.938 MILP=0.873(Optimal) NSGA=0.873 greedy=1.304
+  inst40002: VF=0.552 MILP=0.552(Optimal) NSGA=0.566 greedy=0.559
+  inst40003: VF=0.606 MILP=0.606(Optimal) NSGA=0.637 greedy=0.728
+  inst40004: VF=0.718 MILP=0.634(Optimal) NSGA=0.634 greedy=0.880
+  inst40005: VF=0.629 MILP=0.627(Optimal) NSGA=0.627 greedy=0.811
+  inst40006: VF=0.722 MILP=0.579(Optimal) NSGA=0.602 greedy=0.986
+  inst40007: VF=0.817 MILP=0.574(Optimal) NSGA=0.574 greedy=0.725
+  inst40008: VF=0.609 MILP=0.547(Optimal) NSGA=0.548 greedy=0.663
+  inst40009: VF=0.905 MILP=0.731(Optimal) NSGA=0.731 greedy=1.099
+  inst40010: VF=0.685 MILP=0.603(Optimal) NSGA=0.631 greedy=0.915
+  inst40011: VF=0.814 MILP=0.674(Optimal) NSGA=0.686 greedy=1.032
+  inst40012: VF=0.605 MILP=0.575(Optimal) NSGA=0.587 greedy=0.811
+  inst40013: VF=0.921 MILP=0.693(Optimal) NSGA=0.693 greedy=0.972
+  inst40014: VF=0.703 MILP=0.596(Optimal) NSGA=0.596 greedy=1.144
+  ==> mean obj: VF=0.715 MILP=0.625 NSGA=0.634 greedy=0.877
+  ==> optimality gap: VF-MODRL +14.2%  |  NSGA-II +1.7%  |  greedy +39.2%
+
+=== OPTIMALITY GAP SUMMARY (vs exact MILP) ===
+ HR_COEF    VF  MILP  NSGA  greedy  VF_gap_pct  NSGA_gap_pct  greedy_gap_pct
+     500 0.410 0.397 0.397   0.877       2.841        -0.000         155.843
+    3000 0.715 0.625 0.634   0.877      14.236         1.663          39.219
+
+DONE (9.5 min) -> C:\Users\utente\OneDrive - Università degli Studi dell'Aquila\Documenti\Qazi Salman Friend Paper\dataset_build\results\routing

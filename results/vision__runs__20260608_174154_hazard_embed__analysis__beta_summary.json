@@ -1,0 +1,11 @@
+{
+  "severity": {
+    "sharps": 1.0,
+    "infectious": 0.8,
+    "pathological": 0.8,
+    "general": 0.1
+  },
+  "beta_mean": 0.7051278413416692,
+  "beta_min": 0.22965210599305586,
+  "beta_max": 1.0407898862688505
+}

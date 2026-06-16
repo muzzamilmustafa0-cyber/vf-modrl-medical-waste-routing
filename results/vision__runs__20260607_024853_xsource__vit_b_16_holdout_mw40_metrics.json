@@ -1,0 +1,53 @@
+{
+  "model": "vit_b_16",
+  "cv_macroF1_mean": null,
+  "cv_macroF1_std": null,
+  "cv_fold_macroF1": [],
+  "test_acc": 0.10526315789473684,
+  "test_macroF1": 0.09992927864214991,
+  "test_kappa": -0.01708570863676795,
+  "per_class": {
+    "general": {
+      "P": 0.07849133537206932,
+      "R": 0.7938144329896907,
+      "F1": 0.14285714285714285,
+      "support": 97
+    },
+    "infectious": {
+      "P": 0.5348837209302325,
+      "R": 0.030065359477124184,
+      "F1": 0.05693069306930693,
+      "support": 765
+    },
+    "pathological": {
+      "P": 0.23728813559322035,
+      "R": 0.06334841628959276,
+      "F1": 0.1,
+      "support": 221
+    }
+  },
+  "confusion_matrix": [
+    [
+      77,
+      20,
+      0
+    ],
+    [
+      697,
+      23,
+      45
+    ],
+    [
+      207,
+      0,
+      14
+    ]
+  ],
+  "minutes": 14.9,
+  "holdout": "mw40",
+  "classes": [
+    "general",
+    "infectious",
+    "pathological"
+  ]
+}

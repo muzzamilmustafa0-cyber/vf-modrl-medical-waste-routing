@@ -1,0 +1,69 @@
+
+#### problem size n=15 ####
+  SARSA: obj=84.197 served=10.3/15
+  DQN: obj=7.715 served=14.6/15
+it   0 obj=34.12 served=11.3/15 mand_post=0.64 (0s)
+it  50 obj=2.02 served=13.5/15 mand_post=0.00 (4s)
+it 100 obj=1.55 served=13.7/15 mand_post=0.00 (8s)
+it 150 obj=2.35 served=14.1/15 mand_post=0.02 (12s)
+it 200 obj=1.43 served=14.0/15 mand_post=0.00 (16s)
+it 250 obj=1.34 served=14.0/15 mand_post=0.00 (20s)
+it 300 obj=1.33 served=14.1/15 mand_post=0.00 (24s)
+it 350 obj=1.30 served=14.2/15 mand_post=0.00 (29s)
+it 400 obj=1.29 served=14.3/15 mand_post=0.00 (34s)
+it 450 obj=1.25 served=14.2/15 mand_post=0.00 (39s)
+it 500 obj=1.23 served=14.1/15 mand_post=0.00 (43s)
+it 550 obj=1.28 served=14.0/15 mand_post=0.00 (47s)
+it 600 obj=1.98 served=13.3/15 mand_post=0.02 (50s)
+it 650 obj=1.20 served=12.9/15 mand_post=0.00 (54s)
+it 700 obj=1.17 served=13.4/15 mand_post=0.00 (58s)
+it 750 obj=1.16 served=13.3/15 mand_post=0.00 (65s)
+it 800 obj=1.20 served=13.3/15 mand_post=0.00 (71s)
+it 850 obj=1.17 served=13.9/15 mand_post=0.00 (75s)
+it 900 obj=1.15 served=13.4/15 mand_post=0.00 (78s)
+it 950 obj=1.19 served=13.8/15 mand_post=0.00 (82s)
+it1000 obj=1.17 served=13.3/15 mand_post=0.00 (86s)
+it1050 obj=1.19 served=13.7/15 mand_post=0.00 (90s)
+it1100 obj=1.94 served=13.0/15 mand_post=0.02 (93s)
+it1150 obj=1.17 served=13.4/15 mand_post=0.00 (97s)
+  VF-MODRL: obj=1.128 served=13.5 | greedy: obj=1.585
+
+#### problem size n=49 ####
+  SARSA: obj=79.479 served=13.9/49
+  DQN: obj=218.231 served=30.1/49
+it   0 obj=16.05 served=48.3/49 mand_post=0.17 (0s)
+it  50 obj=7.28 served=47.0/49 mand_post=0.00 (14s)
+it 100 obj=6.21 served=40.7/49 mand_post=0.00 (28s)
+it 150 obj=6.02 served=44.1/49 mand_post=0.00 (42s)
+it 200 obj=5.51 served=36.2/49 mand_post=0.00 (56s)
+it 250 obj=4.81 served=41.5/49 mand_post=0.00 (70s)
+it 300 obj=4.32 served=41.2/49 mand_post=0.00 (84s)
+it 350 obj=4.05 served=43.2/49 mand_post=0.00 (98s)
+it 400 obj=4.86 served=40.3/49 mand_post=0.02 (113s)
+it 450 obj=7.00 served=42.6/49 mand_post=0.06 (128s)
+it 500 obj=3.86 served=44.2/49 mand_post=0.00 (142s)
+it 550 obj=3.75 served=43.0/49 mand_post=0.00 (156s)
+it 600 obj=3.64 served=45.6/49 mand_post=0.00 (172s)
+it 650 obj=3.69 served=44.7/49 mand_post=0.00 (187s)
+it 700 obj=3.50 served=44.1/49 mand_post=0.00 (205s)
+it 750 obj=3.51 served=45.1/49 mand_post=0.00 (222s)
+it 800 obj=3.51 served=45.7/49 mand_post=0.00 (239s)
+it 850 obj=3.44 served=45.3/49 mand_post=0.00 (261s)
+it 900 obj=3.54 served=44.1/49 mand_post=0.00 (281s)
+it 950 obj=3.44 served=45.1/49 mand_post=0.00 (298s)
+it1000 obj=3.41 served=42.1/49 mand_post=0.00 (312s)
+it1050 obj=3.40 served=41.4/49 mand_post=0.00 (326s)
+it1100 obj=3.33 served=43.9/49 mand_post=0.00 (341s)
+it1150 obj=3.34 served=45.7/49 mand_post=0.00 (357s)
+  VF-MODRL: obj=3.189 served=44.8 | greedy: obj=4.381
+
+=== FAIRNESS: RL methods small (n=15) vs large (n=49) ===
+ n   method     obj  served
+15    SARSA  84.197  10.333
+15      DQN   7.715  14.600
+15 VF-MODRL   1.128  13.533
+15   greedy   1.585  15.000
+49    SARSA  79.479  13.933
+49      DQN 218.231  30.133
+49 VF-MODRL   3.189  44.800
+49   greedy   4.381  49.000

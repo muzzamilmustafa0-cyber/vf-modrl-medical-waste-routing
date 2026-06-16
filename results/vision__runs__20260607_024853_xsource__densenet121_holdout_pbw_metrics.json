@@ -1,0 +1,53 @@
+{
+  "model": "densenet121",
+  "cv_macroF1_mean": null,
+  "cv_macroF1_std": null,
+  "cv_fold_macroF1": [],
+  "test_acc": 0.09217101610216547,
+  "test_macroF1": 0.05646697320060116,
+  "test_kappa": -0.0004426955572800484,
+  "per_class": {
+    "general": {
+      "P": 0.09171762090050027,
+      "R": 0.9939759036144579,
+      "F1": 0.16793893129770993,
+      "support": 166
+    },
+    "infectious": {
+      "P": 1.0,
+      "R": 0.000731528895391368,
+      "F1": 0.0014619883040935672,
+      "support": 1367
+    },
+    "pathological": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "support": 268
+    }
+  },
+  "confusion_matrix": [
+    [
+      165,
+      0,
+      1
+    ],
+    [
+      1366,
+      1,
+      0
+    ],
+    [
+      268,
+      0,
+      0
+    ]
+  ],
+  "minutes": 7.6,
+  "holdout": "pbw",
+  "classes": [
+    "general",
+    "infectious",
+    "pathological"
+  ]
+}

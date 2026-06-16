@@ -1,0 +1,230 @@
+RUN C:\Users\utente\OneDrive - Università degli Studi dell'Aquila\Documenti\Qazi Salman Friend Paper\dataset_build\results\vision\runs\20260609_111018_fine_embed
+{
+  "timestamp": "20260609_111018",
+  "task": "fine",
+  "args": {
+    "task": "fine",
+    "models": [
+      "mobilenet_v3_large",
+      "convnext_tiny",
+      "vit_b_16"
+    ],
+    "epochs": 12,
+    "patience": 3,
+    "batch": 40,
+    "folds": 5,
+    "seed": 42,
+    "splits": "splits_embed.csv",
+    "ckpt_root": "C:\\Users\\utente/medwaste_ckpts",
+    "smoke": false
+  },
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.4.4",
+  "pandas": "2.3.3",
+  "img_size": 224,
+  "seed": 42,
+  "n_rows": 6218,
+  "ckpt_dir": "C:\\Users\\utente/medwaste_ckpts\\20260609_111018_fine"
+}
+  [fine/mobilenet_v3_large] fold0 train=4145 val=1037
+      ep00 train_loss=1.9426 train_acc=0.7942 val_acc=0.9103 val_macroF1=0.7847
+      ep01 train_loss=1.4736 train_acc=0.9473 val_acc=0.9769 val_macroF1=0.8907
+      ep02 train_loss=1.4652 train_acc=0.9779 val_acc=0.9740 val_macroF1=0.8739
+      ep03 train_loss=1.4352 train_acc=0.9772 val_acc=0.9923 val_macroF1=0.9412
+      ep04 train_loss=1.4048 train_acc=0.9879 val_acc=0.9942 val_macroF1=0.9463
+      ep05 train_loss=1.4048 train_acc=0.9876 val_acc=0.9952 val_macroF1=0.9501
+      ep06 train_loss=1.4070 train_acc=0.9903 val_acc=0.9894 val_macroF1=0.9180
+      ep07 train_loss=1.4066 train_acc=0.9922 val_acc=0.9961 val_macroF1=0.9632
+      ep08 train_loss=1.4015 train_acc=0.9949 val_acc=0.9961 val_macroF1=0.9715
+      ep09 train_loss=1.3771 train_acc=0.9951 val_acc=0.9971 val_macroF1=0.9841
+      ep10 train_loss=1.3758 train_acc=0.9968 val_acc=0.9971 val_macroF1=0.9841
+      ep11 train_loss=1.3772 train_acc=0.9959 val_acc=0.9971 val_macroF1=0.9841
+  [fine/mobilenet_v3_large] fold0 best val_macroF1=0.9841
+  [fine/mobilenet_v3_large] fold1 train=4145 val=1037
+      ep00 train_loss=1.9907 train_acc=0.7471 val_acc=0.9354 val_macroF1=0.8190
+      ep01 train_loss=1.4723 train_acc=0.9485 val_acc=0.9605 val_macroF1=0.8657
+      ep02 train_loss=1.4609 train_acc=0.9653 val_acc=0.9817 val_macroF1=0.9270
+      ep03 train_loss=1.4176 train_acc=0.9820 val_acc=0.9961 val_macroF1=0.9827
+      ep04 train_loss=1.3840 train_acc=0.9893 val_acc=0.9894 val_macroF1=0.9527
+      ep05 train_loss=1.4305 train_acc=0.9862 val_acc=0.9942 val_macroF1=0.9732
+      ep06 train_loss=1.3906 train_acc=0.9913 val_acc=0.9961 val_macroF1=0.9804
+  [fine/mobilenet_v3_large] fold1 best val_macroF1=0.9827
+  [fine/mobilenet_v3_large] fold2 train=4146 val=1036
+      ep00 train_loss=2.1084 train_acc=0.7468 val_acc=0.9180 val_macroF1=0.8094
+      ep01 train_loss=1.5888 train_acc=0.9417 val_acc=0.9614 val_macroF1=0.8762
+      ep02 train_loss=1.5136 train_acc=0.9646 val_acc=0.9749 val_macroF1=0.8918
+      ep03 train_loss=1.4963 train_acc=0.9769 val_acc=0.9846 val_macroF1=0.9220
+      ep04 train_loss=1.5143 train_acc=0.9862 val_acc=0.9730 val_macroF1=0.9069
+      ep05 train_loss=1.4772 train_acc=0.9903 val_acc=0.9836 val_macroF1=0.9243
+      ep06 train_loss=1.5101 train_acc=0.9932 val_acc=0.9894 val_macroF1=0.9382
+      ep07 train_loss=1.4935 train_acc=0.9932 val_acc=0.9923 val_macroF1=0.9502
+      ep08 train_loss=1.4807 train_acc=0.9930 val_acc=0.9894 val_macroF1=0.9389
+      ep09 train_loss=1.5136 train_acc=0.9942 val_acc=0.9913 val_macroF1=0.9463
+      ep10 train_loss=1.4780 train_acc=0.9944 val_acc=0.9913 val_macroF1=0.9463
+  [fine/mobilenet_v3_large] fold2 best val_macroF1=0.9502
+  [fine/mobilenet_v3_large] fold3 train=4146 val=1036
+      ep00 train_loss=2.1190 train_acc=0.7301 val_acc=0.8591 val_macroF1=0.8083
+      ep01 train_loss=1.6299 train_acc=0.9303 val_acc=0.9527 val_macroF1=0.8855
+      ep02 train_loss=1.6142 train_acc=0.9600 val_acc=0.9739 val_macroF1=0.9330
+      ep03 train_loss=1.5753 train_acc=0.9723 val_acc=0.9865 val_macroF1=0.9422
+      ep04 train_loss=1.5536 train_acc=0.9867 val_acc=0.9836 val_macroF1=0.9389
+      ep05 train_loss=1.5505 train_acc=0.9874 val_acc=0.9855 val_macroF1=0.9490
+      ep06 train_loss=1.5538 train_acc=0.9915 val_acc=0.9903 val_macroF1=0.9641
+      ep07 train_loss=1.5721 train_acc=0.9939 val_acc=0.9903 val_macroF1=0.9630
+      ep08 train_loss=1.5537 train_acc=0.9913 val_acc=0.9923 val_macroF1=0.9676
+      ep09 train_loss=1.5500 train_acc=0.9951 val_acc=0.9913 val_macroF1=0.9587
+      ep10 train_loss=1.5397 train_acc=0.9951 val_acc=0.9923 val_macroF1=0.9692
+      ep11 train_loss=1.5148 train_acc=0.9932 val_acc=0.9923 val_macroF1=0.9692
+  [fine/mobilenet_v3_large] fold3 best val_macroF1=0.9692
+  [fine/mobilenet_v3_large] fold4 train=4146 val=1036
+      ep00 train_loss=1.8653 train_acc=0.7279 val_acc=0.9595 val_macroF1=0.8329
+      ep01 train_loss=1.3661 train_acc=0.9633 val_acc=0.9633 val_macroF1=0.8361
+      ep02 train_loss=1.3514 train_acc=0.9769 val_acc=0.9788 val_macroF1=0.9045
+      ep03 train_loss=1.3079 train_acc=0.9840 val_acc=0.9903 val_macroF1=0.8594
+      ep04 train_loss=1.3203 train_acc=0.9881 val_acc=0.9817 val_macroF1=0.9161
+      ep05 train_loss=1.2955 train_acc=0.9925 val_acc=0.9836 val_macroF1=0.8697
+      ep06 train_loss=1.3131 train_acc=0.9934 val_acc=0.9846 val_macroF1=0.9184
+      ep07 train_loss=1.2954 train_acc=0.9956 val_acc=0.9826 val_macroF1=0.9172
+      ep08 train_loss=1.2752 train_acc=0.9956 val_acc=0.9836 val_macroF1=0.9173
+      ep09 train_loss=1.2652 train_acc=0.9956 val_acc=0.9836 val_macroF1=0.9173
+  [fine/mobilenet_v3_large] fold4 best val_macroF1=0.9184
+==> mobilenet_v3_large: CV macroF1 0.9609+/-0.0245 | TEST acc 0.9971 macroF1 0.9936 kappa 0.9966 (52.2m)
+  [fine/convnext_tiny] fold0 train=4145 val=1037
+      ep00 train_loss=1.9305 train_acc=0.7660 val_acc=0.9200 val_macroF1=0.8114
+      ep01 train_loss=1.4635 train_acc=0.9524 val_acc=0.9691 val_macroF1=0.8656
+      ep02 train_loss=1.4151 train_acc=0.9806 val_acc=0.9981 val_macroF1=0.9769
+      ep03 train_loss=1.4172 train_acc=0.9867 val_acc=0.9971 val_macroF1=0.9768
+      ep04 train_loss=1.3863 train_acc=0.9893 val_acc=0.9846 val_macroF1=0.9249
+      ep05 train_loss=1.4352 train_acc=0.9803 val_acc=0.9981 val_macroF1=0.9776
+      ep06 train_loss=1.3890 train_acc=0.9964 val_acc=0.9990 val_macroF1=0.9981
+      ep07 train_loss=1.3863 train_acc=0.9971 val_acc=0.9990 val_macroF1=0.9981
+      ep08 train_loss=1.3846 train_acc=0.9968 val_acc=0.9990 val_macroF1=0.9986
+      ep09 train_loss=1.3561 train_acc=0.9964 val_acc=0.9990 val_macroF1=0.9981
+      ep10 train_loss=1.3870 train_acc=0.9966 val_acc=0.9990 val_macroF1=0.9981
+      ep11 train_loss=1.3823 train_acc=0.9978 val_acc=0.9990 val_macroF1=0.9981
+  [fine/convnext_tiny] fold0 best val_macroF1=0.9986
+  [fine/convnext_tiny] fold1 train=4145 val=1037
+      ep00 train_loss=1.8391 train_acc=0.8301 val_acc=0.9344 val_macroF1=0.8474
+      ep01 train_loss=1.4804 train_acc=0.9522 val_acc=0.9865 val_macroF1=0.9328
+      ep02 train_loss=1.4186 train_acc=0.9777 val_acc=0.9479 val_macroF1=0.8768
+      ep03 train_loss=1.3814 train_acc=0.9818 val_acc=0.9961 val_macroF1=0.9799
+      ep04 train_loss=1.3915 train_acc=0.9951 val_acc=0.9971 val_macroF1=0.9892
+      ep05 train_loss=1.3904 train_acc=0.9951 val_acc=0.9971 val_macroF1=0.9978
+      ep06 train_loss=1.3610 train_acc=0.9964 val_acc=0.9942 val_macroF1=0.9814
+      ep07 train_loss=1.3919 train_acc=0.9971 val_acc=0.9981 val_macroF1=0.9982
+      ep08 train_loss=1.3734 train_acc=0.9981 val_acc=0.9971 val_macroF1=0.9892
+      ep09 train_loss=1.3861 train_acc=0.9985 val_acc=0.9971 val_macroF1=0.9892
+      ep10 train_loss=1.3669 train_acc=0.9983 val_acc=0.9971 val_macroF1=0.9892
+  [fine/convnext_tiny] fold1 best val_macroF1=0.9982
+  [fine/convnext_tiny] fold2 train=4146 val=1036
+      ep00 train_loss=2.0771 train_acc=0.7466 val_acc=0.9392 val_macroF1=0.8586
+      ep01 train_loss=1.5863 train_acc=0.9505 val_acc=0.9373 val_macroF1=0.8563
+      ep02 train_loss=1.5003 train_acc=0.9779 val_acc=0.9884 val_macroF1=0.9447
+      ep03 train_loss=1.5222 train_acc=0.9913 val_acc=0.9942 val_macroF1=0.9693
+      ep04 train_loss=1.4907 train_acc=0.9903 val_acc=0.9942 val_macroF1=0.9737
+      ep05 train_loss=1.4657 train_acc=0.9964 val_acc=0.9942 val_macroF1=0.9693
+      ep06 train_loss=1.4915 train_acc=0.9968 val_acc=0.9952 val_macroF1=0.9686
+      ep07 train_loss=1.4545 train_acc=0.9988 val_acc=0.9942 val_macroF1=0.9674
+  [fine/convnext_tiny] fold2 best val_macroF1=0.9737
+  [fine/convnext_tiny] fold3 train=4146 val=1036
+      ep00 train_loss=2.0136 train_acc=0.7636 val_acc=0.9517 val_macroF1=0.8876
+      ep01 train_loss=1.6302 train_acc=0.9381 val_acc=0.9788 val_macroF1=0.9117
+      ep02 train_loss=1.5832 train_acc=0.9631 val_acc=0.8967 val_macroF1=0.8427
+      ep03 train_loss=1.5656 train_acc=0.9738 val_acc=0.9846 val_macroF1=0.9346
+      ep04 train_loss=1.5411 train_acc=0.9864 val_acc=0.9865 val_macroF1=0.9259
+      ep05 train_loss=1.5323 train_acc=0.9888 val_acc=0.9894 val_macroF1=0.9470
+      ep06 train_loss=1.4981 train_acc=0.9949 val_acc=0.9884 val_macroF1=0.9504
+      ep07 train_loss=1.5097 train_acc=0.9959 val_acc=0.9913 val_macroF1=0.9494
+      ep08 train_loss=1.5507 train_acc=0.9964 val_acc=0.9913 val_macroF1=0.9534
+      ep09 train_loss=1.5046 train_acc=0.9981 val_acc=0.9913 val_macroF1=0.9534
+      ep10 train_loss=1.5253 train_acc=0.9981 val_acc=0.9913 val_macroF1=0.9534
+      ep11 train_loss=1.5269 train_acc=0.9976 val_acc=0.9913 val_macroF1=0.9534
+  [fine/convnext_tiny] fold3 best val_macroF1=0.9534
+  [fine/convnext_tiny] fold4 train=4146 val=1036
+      ep00 train_loss=1.7740 train_acc=0.8150 val_acc=0.9836 val_macroF1=0.8399
+      ep01 train_loss=1.3599 train_acc=0.9667 val_acc=0.9884 val_macroF1=0.8716
+      ep02 train_loss=1.3190 train_acc=0.9748 val_acc=0.9875 val_macroF1=0.8506
+      ep03 train_loss=1.3247 train_acc=0.9888 val_acc=0.9884 val_macroF1=0.8447
+      ep04 train_loss=1.2855 train_acc=0.9932 val_acc=0.9952 val_macroF1=0.8733
+      ep05 train_loss=1.2909 train_acc=0.9879 val_acc=0.9817 val_macroF1=0.8598
+      ep06 train_loss=1.3146 train_acc=0.9951 val_acc=0.9817 val_macroF1=0.9215
+      ep07 train_loss=1.2988 train_acc=0.9976 val_acc=0.9932 val_macroF1=0.8712
+      ep08 train_loss=1.2563 train_acc=0.9981 val_acc=0.9884 val_macroF1=0.8678
+      ep09 train_loss=1.2868 train_acc=0.9981 val_acc=0.9932 val_macroF1=0.8702
+  [fine/convnext_tiny] fold4 best val_macroF1=0.9215
+==> convnext_tiny: CV macroF1 0.9691+/-0.0291 | TEST acc 0.9971 macroF1 0.9897 kappa 0.9966 (58.0m)
+  [fine/vit_b_16] fold0 train=4145 val=1037
+      ep00 train_loss=3.4972 train_acc=0.0757 val_acc=0.2903 val_macroF1=0.2012
+      ep01 train_loss=2.7964 train_acc=0.3544 val_acc=0.5786 val_macroF1=0.4859
+      ep02 train_loss=2.4155 train_acc=0.5197 val_acc=0.6374 val_macroF1=0.5275
+      ep03 train_loss=2.1128 train_acc=0.6422 val_acc=0.6721 val_macroF1=0.5750
+      ep04 train_loss=2.0180 train_acc=0.6876 val_acc=0.6393 val_macroF1=0.6166
+      ep05 train_loss=1.8990 train_acc=0.7204 val_acc=0.7994 val_macroF1=0.6905
+      ep06 train_loss=1.7824 train_acc=0.8049 val_acc=0.8120 val_macroF1=0.7037
+      ep07 train_loss=1.7835 train_acc=0.8187 val_acc=0.9045 val_macroF1=0.7897
+      ep08 train_loss=1.6007 train_acc=0.8728 val_acc=0.9171 val_macroF1=0.8266
+      ep09 train_loss=1.5442 train_acc=0.9029 val_acc=0.9190 val_macroF1=0.8262
+      ep10 train_loss=1.5189 train_acc=0.9209 val_acc=0.9277 val_macroF1=0.8283
+      ep11 train_loss=1.5251 train_acc=0.9182 val_acc=0.9277 val_macroF1=0.8279
+  [fine/vit_b_16] fold0 best val_macroF1=0.8283
+  [fine/vit_b_16] fold1 train=4145 val=1037
+      ep00 train_loss=2.8631 train_acc=0.3468 val_acc=0.6365 val_macroF1=0.5945
+      ep01 train_loss=1.8734 train_acc=0.7447 val_acc=0.7126 val_macroF1=0.6556
+      ep02 train_loss=1.8379 train_acc=0.7388 val_acc=0.8582 val_macroF1=0.7824
+      ep03 train_loss=1.6670 train_acc=0.8646 val_acc=0.8322 val_macroF1=0.7666
+      ep04 train_loss=1.5116 train_acc=0.9255 val_acc=0.9566 val_macroF1=0.8508
+      ep05 train_loss=1.4582 train_acc=0.9544 val_acc=0.9682 val_macroF1=0.9227
+      ep06 train_loss=1.4566 train_acc=0.9583 val_acc=0.9113 val_macroF1=0.8561
+      ep07 train_loss=1.4034 train_acc=0.9638 val_acc=0.9624 val_macroF1=0.9234
+      ep08 train_loss=1.4024 train_acc=0.9794 val_acc=0.9855 val_macroF1=0.9824
+      ep09 train_loss=1.3901 train_acc=0.9903 val_acc=0.9894 val_macroF1=0.9649
+      ep10 train_loss=1.3815 train_acc=0.9939 val_acc=0.9923 val_macroF1=0.9823
+      ep11 train_loss=1.3973 train_acc=0.9932 val_acc=0.9913 val_macroF1=0.9815
+  [fine/vit_b_16] fold1 best val_macroF1=0.9824
+  [fine/vit_b_16] fold2 train=4146 val=1036
+      ep00 train_loss=3.7242 train_acc=0.0626 val_acc=0.2519 val_macroF1=0.1651
+      ep01 train_loss=3.0307 train_acc=0.2932 val_acc=0.3417 val_macroF1=0.3228
+      ep02 train_loss=2.7165 train_acc=0.4049 val_acc=0.5936 val_macroF1=0.5151
+      ep03 train_loss=2.4343 train_acc=0.5367 val_acc=0.6023 val_macroF1=0.5268
+      ep04 train_loss=2.2339 train_acc=0.6058 val_acc=0.6216 val_macroF1=0.5291
+      ep05 train_loss=2.1038 train_acc=0.6697 val_acc=0.7066 val_macroF1=0.6603
+      ep06 train_loss=2.0005 train_acc=0.7303 val_acc=0.7220 val_macroF1=0.5938
+      ep07 train_loss=1.8970 train_acc=0.7592 val_acc=0.8456 val_macroF1=0.7446
+      ep08 train_loss=1.7814 train_acc=0.8323 val_acc=0.8272 val_macroF1=0.7992
+      ep09 train_loss=1.7590 train_acc=0.8539 val_acc=0.8803 val_macroF1=0.7858
+      ep10 train_loss=1.6764 train_acc=0.8900 val_acc=0.8842 val_macroF1=0.7938
+      ep11 train_loss=1.6361 train_acc=0.8913 val_acc=0.8793 val_macroF1=0.7801
+  [fine/vit_b_16] fold2 best val_macroF1=0.7992
+  [fine/vit_b_16] fold3 train=4146 val=1036
+      ep00 train_loss=2.7702 train_acc=0.3871 val_acc=0.5637 val_macroF1=0.5345
+      ep01 train_loss=2.1340 train_acc=0.6840 val_acc=0.7761 val_macroF1=0.7059
+      ep02 train_loss=1.8129 train_acc=0.8291 val_acc=0.9295 val_macroF1=0.8265
+      ep03 train_loss=1.6895 train_acc=0.8886 val_acc=0.9353 val_macroF1=0.8662
+      ep04 train_loss=1.6085 train_acc=0.9374 val_acc=0.9537 val_macroF1=0.9022
+      ep05 train_loss=1.5816 train_acc=0.9597 val_acc=0.9517 val_macroF1=0.9107
+      ep06 train_loss=1.5838 train_acc=0.9738 val_acc=0.9662 val_macroF1=0.9223
+      ep07 train_loss=1.5164 train_acc=0.9850 val_acc=0.9691 val_macroF1=0.9160
+      ep08 train_loss=1.5496 train_acc=0.9871 val_acc=0.9681 val_macroF1=0.9147
+      ep09 train_loss=1.5277 train_acc=0.9908 val_acc=0.9768 val_macroF1=0.9211
+  [fine/vit_b_16] fold3 best val_macroF1=0.9223
+  [fine/vit_b_16] fold4 train=4146 val=1036
+      ep00 train_loss=3.3187 train_acc=0.1328 val_acc=0.3475 val_macroF1=0.3283
+      ep01 train_loss=2.4350 train_acc=0.4367 val_acc=0.4759 val_macroF1=0.5292
+      ep02 train_loss=2.1081 train_acc=0.5876 val_acc=0.6815 val_macroF1=0.5675
+      ep03 train_loss=1.8994 train_acc=0.6951 val_acc=0.8330 val_macroF1=0.7267
+      ep04 train_loss=1.7216 train_acc=0.7592 val_acc=0.7963 val_macroF1=0.6671
+      ep05 train_loss=1.6363 train_acc=0.8034 val_acc=0.8697 val_macroF1=0.6914
+      ep06 train_loss=1.5997 train_acc=0.8432 val_acc=0.8658 val_macroF1=0.7581
+      ep07 train_loss=1.4342 train_acc=0.8990 val_acc=0.9295 val_macroF1=0.7946
+      ep08 train_loss=1.4050 train_acc=0.9301 val_acc=0.9585 val_macroF1=0.8124
+      ep09 train_loss=1.3907 train_acc=0.9430 val_acc=0.9440 val_macroF1=0.8274
+      ep10 train_loss=1.3779 train_acc=0.9449 val_acc=0.9633 val_macroF1=0.8390
+      ep11 train_loss=1.3597 train_acc=0.9573 val_acc=0.9575 val_macroF1=0.8326
+  [fine/vit_b_16] fold4 best val_macroF1=0.8390
+==> vit_b_16: CV macroF1 0.8742+/-0.0678 | TEST acc 0.9739 macroF1 0.9100 kappa 0.9695 (130.4m)
+
+All results + logs saved under: C:\Users\utente\OneDrive - Università degli Studi dell'Aquila\Documenti\Qazi Salman Friend Paper\dataset_build\results\vision\runs\20260609_111018_fine_embed

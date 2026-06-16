@@ -1,0 +1,19 @@
+training SARSA HR=500 ...
+  SARSA HR500: obj=93.116±98.025 served=14.2
+training DQN HR=500 ...
+  DQN HR500: obj=238.556±92.247 served=29.1
+training SARSA HR=3000 ...
+  SARSA HR3000: obj=66.041±112.341 served=14.2
+training DQN HR=3000 ...
+  DQN HR3000: obj=207.035±81.480 served=29.4
+
+=== SARSA/DQN baselines ===
+ HR_COEF method     obj  obj_std  served
+     500  SARSA  93.116   98.025   14.15
+     500    DQN 238.556   92.247   29.15
+     500 greedy   4.341    0.358   49.00
+    3000  SARSA  66.041  112.341   14.25
+    3000    DQN 207.035   81.480   29.40
+    3000 greedy   4.341    0.358   49.00
+
+DONE (24.6 min)

@@ -1,0 +1,53 @@
+{
+  "model": "mobilenet_v3_large",
+  "cv_macroF1_mean": null,
+  "cv_macroF1_std": null,
+  "cv_fold_macroF1": [],
+  "test_acc": 0.12927054478301014,
+  "test_macroF1": 0.0956941751059398,
+  "test_kappa": -0.0034694587408548028,
+  "per_class": {
+    "general": {
+      "P": 0.08035714285714286,
+      "R": 0.8350515463917526,
+      "F1": 0.14660633484162897,
+      "support": 97
+    },
+    "infectious": {
+      "P": 0.7866666666666666,
+      "R": 0.07712418300653595,
+      "F1": 0.14047619047619048,
+      "support": 765
+    },
+    "pathological": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "support": 221
+    }
+  },
+  "confusion_matrix": [
+    [
+      81,
+      16,
+      0
+    ],
+    [
+      706,
+      59,
+      0
+    ],
+    [
+      221,
+      0,
+      0
+    ]
+  ],
+  "minutes": 4.7,
+  "holdout": "mw40",
+  "classes": [
+    "general",
+    "infectious",
+    "pathological"
+  ]
+}

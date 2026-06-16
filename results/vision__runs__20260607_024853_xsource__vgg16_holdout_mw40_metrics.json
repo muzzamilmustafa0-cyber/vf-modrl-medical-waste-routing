@@ -1,0 +1,53 @@
+{
+  "model": "vgg16",
+  "cv_macroF1_mean": null,
+  "cv_macroF1_std": null,
+  "cv_fold_macroF1": [],
+  "test_acc": 0.4939981532779317,
+  "test_macroF1": 0.27707831707864133,
+  "test_kappa": 0.05238148461575309,
+  "per_class": {
+    "general": {
+      "P": 0.07819905213270142,
+      "R": 0.3402061855670103,
+      "F1": 0.12716763005780346,
+      "support": 97
+    },
+    "infectious": {
+      "P": 0.7594553706505295,
+      "R": 0.6562091503267974,
+      "F1": 0.7040673211781207,
+      "support": 765
+    },
+    "pathological": {
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "support": 221
+    }
+  },
+  "confusion_matrix": [
+    [
+      33,
+      64,
+      0
+    ],
+    [
+      263,
+      502,
+      0
+    ],
+    [
+      126,
+      95,
+      0
+    ]
+  ],
+  "minutes": 13.5,
+  "holdout": "mw40",
+  "classes": [
+    "general",
+    "infectious",
+    "pathological"
+  ]
+}

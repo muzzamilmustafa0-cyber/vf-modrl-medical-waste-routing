@@ -1,0 +1,53 @@
+{
+  "model": "efficientnet_b0",
+  "cv_macroF1_mean": null,
+  "cv_macroF1_std": null,
+  "cv_fold_macroF1": [],
+  "test_acc": 0.10105496946141032,
+  "test_macroF1": 0.06684333781604092,
+  "test_kappa": 0.002698285875333606,
+  "per_class": {
+    "general": {
+      "P": 0.09218662169758292,
+      "R": 0.9879518072289156,
+      "F1": 0.1686375321336761,
+      "support": 166
+    },
+    "infectious": {
+      "P": 1.0,
+      "R": 0.012435991221653255,
+      "F1": 0.024566473988439308,
+      "support": 1367
+    },
+    "pathological": {
+      "P": 0.2,
+      "R": 0.0037313432835820895,
+      "F1": 0.007326007326007326,
+      "support": 268
+    }
+  },
+  "confusion_matrix": [
+    [
+      164,
+      0,
+      2
+    ],
+    [
+      1348,
+      17,
+      2
+    ],
+    [
+      267,
+      0,
+      1
+    ]
+  ],
+  "minutes": 7.1,
+  "holdout": "pbw",
+  "classes": [
+    "general",
+    "infectious",
+    "pathological"
+  ]
+}

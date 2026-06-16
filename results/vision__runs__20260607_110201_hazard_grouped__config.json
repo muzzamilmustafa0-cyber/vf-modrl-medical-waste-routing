@@ -1,0 +1,35 @@
+{
+  "timestamp": "20260607_110201",
+  "task": "hazard",
+  "args": {
+    "task": "hazard",
+    "models": [
+      "vgg16",
+      "resnet50",
+      "densenet121",
+      "efficientnet_b0",
+      "mobilenet_v3_large",
+      "convnext_tiny",
+      "vit_b_16"
+    ],
+    "epochs": 12,
+    "patience": 3,
+    "batch": 40,
+    "folds": 5,
+    "seed": 42,
+    "splits": "splits_grouped.csv",
+    "ckpt_root": "C:\\Users\\utente/medwaste_ckpts",
+    "smoke": false
+  },
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.4.4",
+  "pandas": "2.3.3",
+  "img_size": 224,
+  "seed": 42,
+  "n_rows": 6218,
+  "ckpt_dir": "C:\\Users\\utente/medwaste_ckpts\\20260607_110201_hazard"
+}

@@ -1,0 +1,10 @@
+hospitals=49  days=1096  rows=53704  span=2021-01-01..2024-01-01
+
+daily waste_kg per hospital category:
+           mean    min     max
+category                      
+large     583.1  187.9  1506.7
+medium    224.0   66.9   689.9
+small      69.2   13.1   304.2
+
+overall daily total (all hospitals) mean = 6480 kg

@@ -1,0 +1,37 @@
+[2026-06-09 15:16:17] ######## OVERNIGHT BATCH START ########
+[2026-06-09 15:16:17] waiting for RL baselines + fine-vision vit to finish ...
+[2026-06-09 15:26:17] prerequisites done (RL csv present, vit >=3 models).
+[2026-06-09 15:26:17] === STAGE: vision finalize (merge+CHAE+temp-scale) (merge_fine.py) ===
+[2026-06-09 15:26:20] vision finalize (merge+CHAE+temp-scale): exit=0
+       densenet121    0.9961        0.9858 0.3992
+   efficientnet_b0    0.9971        0.9897 0.3950
+mobilenet_v3_large    0.9971        0.9936 0.4080
+     convnext_tiny    0.9971        0.9897 0.4034
+          vit_b_16    0.9739        0.9100 0.4174
+              CHAE    0.9961        0.9858 0.4146
+analysis saved -> C:\Users\utente\OneDrive - Università degli Studi dell'Aquila\Documenti\Qazi Salman Friend Paper\dataset_build\results\vision\runs\fine_embed_MERGED\analysis
+CHAE temperature scaling: T=0.212  ECE 0.4204 -> 0.0090
+[2026-06-09 15:26:20] === STAGE: grad-cam (gradcam.py) ===
+[2026-06-09 15:26:30] grad-cam: exit=0
+loaded C:\Users\utente/medwaste_ckpts\20260606_130055_hazard\resnet50_fold0.pt
+Grad-CAM overlays saved -> C:\Users\utente\OneDrive - Università degli Studi dell'Aquila\Documenti\Qazi Salman Friend Paper\dataset_build\results\vision\gradcam
+[2026-06-09 15:26:30] === STAGE: ablation study (run_ablations.py) ===
+[2026-06-09 16:08:19] ablation study: exit=0
+
+[2026-06-09 16:08:19] === STAGE: sensitivity analysis (sensitivity.py) ===
+[2026-06-09 16:08:32] sensitivity analysis: exit=0
+HR=500: VF obj=1.670 served=10.6 infeasible=0.00
+HR=1000: VF obj=2.378 served=10.6 infeasible=0.00
+HR=1500: VF obj=3.100 served=10.6 infeasible=0.00
+HR=2000: VF obj=3.085 served=45.2 infeasible=0.00
+HR=3000: VF obj=3.188 served=45.2 infeasible=0.00
+HR=4500: VF obj=3.343 served=45.2 infeasible=0.00
+HR=6000: VF obj=3.716 served=49.0 infeasible=0.00
+saved sensitivity_lambda.csv, sensitivity_hr.csv
+[2026-06-09 16:08:32] ######## OVERNIGHT BATCH COMPLETE ########
+[2026-06-09 16:08:32] artifact OK  routing/ablations.csv
+[2026-06-09 16:08:32] artifact OK  routing/sensitivity_lambda.csv
+[2026-06-09 16:08:32] artifact OK  routing/sensitivity_hr.csv
+[2026-06-09 16:08:32] artifact OK  routing/milp_gap.csv
+[2026-06-09 16:08:32] artifact OK  routing/rl_baselines.csv
+[2026-06-09 16:08:32] artifact OK  routing/grounded_comparison.csv
