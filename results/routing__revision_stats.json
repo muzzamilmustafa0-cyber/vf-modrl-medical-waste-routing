@@ -1,0 +1,76 @@
+{
+  "checkpoint": "vf_grounded_hr3000.pt",
+  "n_instances": 40,
+  "objective": {
+    "VF-MODRL": {
+      "mean": 3.252,
+      "sd": 0.224,
+      "ci95": 0.069
+    },
+    "NSGA-II": {
+      "mean": 4.693,
+      "sd": 0.19,
+      "ci95": 0.059
+    },
+    "greedy": {
+      "mean": 4.332,
+      "sd": 0.292,
+      "ci95": 0.09
+    },
+    "random": {
+      "mean": 7.539,
+      "sd": 0.473,
+      "ci95": 0.147
+    }
+  },
+  "wilcoxon_vf_vs": {
+    "NSGA-II": {
+      "W": 0.0,
+      "p": 1.8189894035458565e-12,
+      "median_diff": 1.516
+    },
+    "greedy": {
+      "W": 0.0,
+      "p": 1.8189894035458565e-12,
+      "median_diff": 1.084
+    },
+    "random": {
+      "W": 0.0,
+      "p": 1.8189894035458565e-12,
+      "median_diff": 4.221
+    }
+  },
+  "runtime_s": {
+    "VF-MODRL_inference": 0.0437,
+    "VF-MODRL_inference_sd": 0.0152,
+    "NSGA-II_solve": 3.954,
+    "speedup_x": 90.4
+  },
+  "severity_sensitivity": [
+    {
+      "infectious_pathological_severity": 0.6,
+      "obj": 3.217,
+      "served": 45.4
+    },
+    {
+      "infectious_pathological_severity": 0.7,
+      "obj": 3.265,
+      "served": 45.2
+    },
+    {
+      "infectious_pathological_severity": 0.8,
+      "obj": 3.273,
+      "served": 45.4
+    },
+    {
+      "infectious_pathological_severity": 0.9,
+      "obj": 3.268,
+      "served": 45.5
+    },
+    {
+      "infectious_pathological_severity": 1.0,
+      "obj": 3.261,
+      "served": 45.6
+    }
+  ]
+}
